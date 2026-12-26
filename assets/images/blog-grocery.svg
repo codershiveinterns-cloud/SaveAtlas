@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Pantry jars, grain sack, and recurring subscription savings tag">
+  <rect width="640" height="360" fill="#E8EFE2"/>
+  <rect x="18" y="18" width="604" height="324" rx="26" fill="#FDF9F3" stroke="#BCD0AE" stroke-width="1.5"/>
+  <rect x="18" y="256" width="604" height="86" rx="0" fill="#F7EFE4"/>
+  <line x1="18" y1="256" x2="622" y2="256" stroke="#D7C3AD" stroke-width="3"/>
+
+  <!-- Spice Jar 1 (Saffron) -->
+  <g transform="translate(86 128)">
+    <rect x="10" y="0" width="64" height="16" rx="6" fill="#211913"/>
+    <rect x="2" y="16" width="80" height="114" rx="16" fill="#C2490A"/>
+    <rect x="12" y="54" width="60" height="36" rx="6" fill="#FDF9F3"/>
+    <text x="42" y="76" text-anchor="middle" fill="#211913" font-family="sans-serif" font-size="10" font-weight="800">SPICES</text>
+    <rect x="16" y="26" width="10" height="18" rx="5" fill="#FDECE2" opacity="0.35"/>
+  </g>
+
+  <!-- Tall Grain / Oil Bottle (Olive) -->
+  <g transform="translate(188 84)">
+    <rect x="24" y="0" width="32" height="22" rx="4" fill="#C98A12"/>
+    <path d="M22 22 H58 L70 68 V158 A14 14 0 0 1 56 172 H24 A14 14 0 0 1 10 158 V68 Z" fill="#3E5C2A"/>
+    <rect x="18" y="88" width="44" height="44" rx="6" fill="#FCF3DF"/>
+    <circle cx="40" cy="110" r="9" fill="#C98A12"/>
+    <rect x="22" y="68" width="8" height="14" rx="4" fill="#E8EFE2" opacity="0.35"/>
+  </g>
+
+  <!-- Dry Fruit Jar (Marigold) -->
+  <g transform="translate(284 146)">
+    <rect x="8" y="0" width="76" height="16" rx="6" fill="#473527"/>
+    <rect x="0" y="16" width="92" height="96" rx="18" fill="#C98A12"/>
+    <rect x="14" y="48" width="64" height="32" rx="6" fill="#FDF9F3"/>
+    <text x="46" y="68" text-anchor="middle" fill="#211913" font-family="sans-serif" font-size="10" font-weight="800">PANTRY</text>
+  </g>
+
+  <!-- Right Subscription Budget Card -->
+  <g transform="translate(410 76)">
+    <rect x="0" y="0" width="174" height="184" rx="20" fill="#211913"/>
+    <rect x="18" y="18" width="90" height="22" rx="11" fill="#3E5C2A"/>
+    <text x="63" y="33" text-anchor="middle" fill="#E8EFE2" font-family="sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.6">MONTHLY BOX</text>
+
+    <text x="18" y="72" fill="#FDF9F3" font-family="sans-serif" font-size="26" font-weight="800">12–18%</text>
+    <text x="18" y="92" fill="#EFC4A8" font-family="sans-serif" font-size="12" font-weight="600">Typical bundle savings</text>
+
+    <rect x="18" y="114" width="138" height="10" rx="5" fill="#473527"/>
+    <rect x="18" y="114" width="98" height="10" rx="5" fill="#C98A12"/>
+
+    <rect x="18" y="140" width="138" height="26" rx="13" fill="#C2490A"/>
+    <text x="87" y="157" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="700">Auto-Restock Plan</text>
+  </g>
+
+  <!-- Pantry Shelf Tags -->
+  <rect x="86" y="280" width="150" height="32" rx="16" fill="#FFFFFF" stroke="#D7C3AD"/>
+  <text x="161" y="300" text-anchor="middle" fill="#3E5C2A" font-family="sans-serif" font-size="12" font-weight="700">Zero Delivery Fees</text>
+
+  <rect x="252" y="280" width="150" height="32" rx="16" fill="#FFFFFF" stroke="#D7C3AD"/>
+  <text x="327" y="300" text-anchor="middle" fill="#9E3906" font-family="sans-serif" font-size="12" font-weight="700">Compare Per-Kg Cost</text>
+</svg>

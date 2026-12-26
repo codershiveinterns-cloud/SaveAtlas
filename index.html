@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SaveAtlas — Curated Coupons &amp; Verified Codes for Indian Shoppers</title>
+  <meta name="description" content="SaveAtlas curates interactive promo codes, direct merchant deals, and practical Indian online shopping guides across fashion, electronics, pantry, home, beauty, travel, books, and fitness." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="navbar-pill">
+      <a href="index.html" class="brand" aria-label="SaveAtlas Home">
+        <img src="assets/favicon.svg" alt="" class="brand-mark" width="34" height="34" />
+        <span>Save<em>Atlas</em></span>
+      </a>
+
+      <nav class="nav-primary" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="deals.html">Deals</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="affiliate-wrapper">
+          <button type="button" class="affiliate-btn" aria-expanded="false" aria-controls="affiliate-popover">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <circle cx="12" cy="8" r="0.6" fill="currentColor"></circle>
+            </svg>
+            <span>Affiliate</span>
+          </button>
+          <div id="affiliate-popover" class="affiliate-popover" role="tooltip">
+            <strong>Affiliate Disclosure</strong>
+            <p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p>
+          </div>
+        </div>
+
+        <a href="deals.html" class="btn btn-primary btn-sm nav-cta-desktop">Browse Deals</a>
+
+        <button type="button" class="mobile-menu-btn" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-head">
+      <a href="index.html" class="brand">
+        <img src="assets/favicon.svg" alt="" class="brand-mark" width="32" height="32" />
+        <span>Save<em>Atlas</em></span>
+      </a>
+      <button type="button" class="drawer-close" data-drawer-close aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="18" height="18" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html" class="active">Home <span>&rarr;</span></a></li>
+      <li><a href="deals.html">Deals <span>&rarr;</span></a></li>
+      <li><a href="categories.html">Categories <span>&rarr;</span></a></li>
+      <li><a href="blogs.html">Blogs <span>&rarr;</span></a></li>
+      <li><a href="about.html">About <span>&rarr;</span></a></li>
+      <li><a href="contact.html">Contact <span>&rarr;</span></a></li>
+    </ul>
+    <a href="deals.html" class="btn btn-primary" style="width:100%;">Browse Deals</a>
+    <div class="drawer-disclosure">
+      <strong>Affiliate Disclosure</strong>
+      some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Curated Coupons &amp; Verified Codes</span>
+          <h1>Reveal honest promo codes before every online checkout.</h1>
+          <p class="hero-lead">SaveAtlas maps out curated vouchers, direct merchant markdowns, and practical shopping guides for Indian households—without countdown traps, pop-up spam, or fake ratings.</p>
+
+          <form id="hero-search-form" class="hero-search" role="search" aria-label="Search coupons and stores">
+            <label for="hero-search-input" class="sr-only">Search merchants, categories, or offers</label>
+            <input id="hero-search-input" type="search" placeholder="Search kurtas, earbuds, spices, homestays..." autocomplete="off" />
+            <button type="submit" class="btn btn-primary">Search Deals</button>
+          </form>
+
+          <div class="hero-quick-links">
+            <span>Popular:</span>
+            <a href="deals.html?category=fashion">Fashion</a>
+            <a href="deals.html?category=electronics">Audio</a>
+            <a href="deals.html?category=grocery">Grocery</a>
+            <a href="deals.html?category=home">Homeware</a>
+            <a href="deals.html?category=travel">Travel</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong data-total-offers>18</strong>
+              <span>Curated demo offers</span>
+            </div>
+            <div class="hero-stat">
+              <strong>8</strong>
+              <span>Shopping categories</span>
+            </div>
+            <div class="hero-stat">
+              <strong>0</strong>
+              <span>Pop-ups or login walls</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/images/hero-coupons.svg" alt="Layered stack of SaveAtlas promo code tickets and verified atlas seal" width="560" height="440" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <span class="eyebrow eyebrow-olive">How It Works</span>
+          <h2>Three Calm Steps to Smarter Carts</h2>
+          <p>Review merchant eligibility first, reveal the exact code in monospace, and paste cleanly at checkout.</p>
+        </div>
+
+        <div class="steps-panel">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Browse by Category</h3>
+            <p>Jump straight into handloom fashion, audio gadgets, pantry staples, cookware, Ayurveda care, stays, books, or fitness gear.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Click Show Code</h3>
+            <p>Promo codes remain neatly masked until you tap <strong>Show Code</strong>—revealing the exact string and copying it automatically.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Verify Checkout Terms</h3>
+            <p>Confirm minimum cart values, payment-mode rules, and excluded SKUs inside the merchant checkout before paying.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Featured Picks</span>
+            <h2>Six Curated Offers Ready to Reveal</h2>
+            <p>Tap <strong>Show Code</strong> on any promo card to unmask and copy, or check our auto-applied direct deals.</p>
+          </div>
+          <a href="deals.html" class="btn btn-outline">View All 18 Deals &rarr;</a>
+        </div>
+
+        <div id="featured-deals-grid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow eyebrow-marigold">Shop by Category</span>
+            <h2>Explore All 8 Shopping Aisles</h2>
+            <p>Counts update directly from the live SaveAtlas catalog so you always know what is listed.</p>
+          </div>
+          <a href="categories.html" class="btn btn-outline">All Categories &rarr;</a>
+        </div>
+
+        <div class="grid-4">
+          <a href="deals.html?category=fashion" class="category-card">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23Z"/></svg>
+            </span>
+            <h3>Fashion &amp; Handloom</h3>
+            <p>Cotton kurtas, shirts, dupattas &amp; kolhapuris.</p>
+            <div class="category-foot"><span class="category-count" data-category-count="fashion">3 offers</span><span class="category-cta">Open &rarr;</span></div>
+          </a>
+
+          <a href="deals.html?category=electronics" class="category-card">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            </span>
+            <h3>Audio &amp; Gadgets</h3>
+            <p>Earbuds, speakers, GaN chargers &amp; cables.</p>
+            <div class="category-foot"><span class="category-count" data-category-count="electronics">2 offers</span><span class="category-cta">Open &rarr;</span></div>
+          </a>
+
+          <a href="deals.html?category=grocery" class="category-card">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            </span>
+            <h3>Grocery &amp; Pantry</h3>
+            <p>Whole spices, oils, millets, teas &amp; dry fruits.</p>
+            <div class="category-foot"><span class="category-count" data-category-count="grocery">3 offers</span><span class="category-cta">Open &rarr;</span></div>
+          </a>
+
+          <a href="deals.html?category=home" class="category-card">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </span>
+            <h3>Home &amp; Kitchenware</h3>
+            <p>Stoneware, clay cookware, linen &amp; copper.</p>
+            <div class="category-foot"><span class="category-count" data-category-count="home">2 offers</span><span class="category-cta">Open &rarr;</span></div>
+          </a>
+
+          <a href="deals.html?category=beauty" class="category-card">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <h3>Beauty &amp; Ayurveda</h3>
+            <p>Botanical cleansers, oils &amp; mineral SPF care.</p>
+            <div class="category-foot"><span class="category-count" data-category-count="beauty">2 offers</span><span class="category-cta">Open &rarr;</span></div>
+          </a>
+
+          <a href="deals.html?category=travel" class="category-card">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            </span>
+            <h3>Travel &amp; Stays</h3>
+            <p>Homestays, hill escapes &amp; intercity passes.</p>
+            <div class="category-foot"><span class="category-count" data-category-count="travel">2 offers</span><span class="category-cta">Open &rarr;</span></div>
+          </a>
+
+          <a href="deals.html?category=books" class="category-card">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </span>
+            <h3>Books &amp; Stationery</h3>
+            <p>Indian fiction, journals, pens &amp; planners.</p>
+            <div class="category-foot"><span class="category-count" data-category-count="books">2 offers</span><span class="category-cta">Open &rarr;</span></div>
+          </a>
+
+          <a href="deals.html?category=fitness" class="category-card">
+            <span class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5h11"/><path d="M6.5 17.5h11"/><path d="M4 9v6"/><path d="M20 9v6"/><path d="M2 10.5v3"/><path d="M22 10.5v3"/></svg>
+            </span>
+            <h3>Fitness &amp; Outdoors</h3>
+            <p>Cork yoga mats, kettlebells &amp; flasks.</p>
+            <div class="category-foot"><span class="category-count" data-category-count="fitness">2 offers</span><span class="category-cta">Open &rarr;</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow eyebrow-olive">Savings Guides</span>
+            <h2>Four Practical Guides for Indian Shoppers</h2>
+            <p>Independent editorial explainers on festive stacking, checkout exclusions, groceries, and travel timing.</p>
+          </div>
+          <a href="blogs.html" class="btn btn-outline">Read All Guides &rarr;</a>
+        </div>
+
+        <div class="grid-2">
+          <article class="blog-card">
+            <a href="blog-stacking-offers-india.html" class="blog-thumb">
+              <img src="assets/images/blog-stacking.svg" alt="Illustration of stacking store promo codes, bank offers, and wallet cashback" loading="lazy" width="640" height="360" />
+            </a>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span class="badge badge-saffron">Festive Strategy</span>
+                <span>December 18, 2026 &middot; 6 min read</span>
+              </div>
+              <h3><a href="blog-stacking-offers-india.html">Stacking Bank Offers, Wallets &amp; Promo Codes During Indian Festive Sales</a></h3>
+              <p>Learn the exact sequence for applying merchant coupons, instant card discounts, and UPI cashback without losing eligibility.</p>
+              <a href="blog-stacking-offers-india.html" class="blog-read-more">Read Guide &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <a href="blog-checkout-exclusions.html" class="blog-thumb">
+              <img src="assets/images/blog-exclusions.svg" alt="Checkout coupon validation checklist showing common exclusions" loading="lazy" width="640" height="360" />
+            </a>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span class="badge badge-marigold">Checkout Tips</span>
+                <span>December 11, 2026 &middot; 5 min read</span>
+              </div>
+              <h3><a href="blog-checkout-exclusions.html">Why Promo Codes Fail at Checkout: 7 Exclusions Shoppers Miss</a></h3>
+              <p>Minimum cart gaps, first-order locks, payment mode rules, and excluded SKUs explained clearly before you complete payment.</p>
+              <a href="blog-checkout-exclusions.html" class="blog-read-more">Read Guide &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <a href="blog-grocery-monthly-budget.html" class="blog-thumb">
+              <img src="assets/images/blog-grocery.svg" alt="Pantry jars, oil bottle, and recurring subscription savings tag" loading="lazy" width="640" height="360" />
+            </a>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span class="badge badge-olive">Home Budget</span>
+                <span>December 4, 2026 &middot; 5 min read</span>
+              </div>
+              <h3><a href="blog-grocery-monthly-budget.html">Trimming Monthly Pantry &amp; Grocery Bills With Subscription Bundles</a></h3>
+              <p>Compare per-kilogram unit pricing, skip-delivery windows, and pantry box offers to lower recurring kitchen expenses.</p>
+              <a href="blog-grocery-monthly-budget.html" class="blog-read-more">Read Guide &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <a href="blog-travel-booking-windows.html" class="blog-thumb">
+              <img src="assets/images/blog-travel.svg" alt="Warm Indian hill homestay arch and domestic flight booking calendar" loading="lazy" width="640" height="360" />
+            </a>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span class="badge badge-marigold">Travel Planning</span>
+                <span>November 26, 2026 &middot; 7 min read</span>
+              </div>
+              <h3><a href="blog-travel-booking-windows.html">Smart Domestic Flight &amp; Homestay Booking Windows in India</a></h3>
+              <p>Practical booking lead times, mid-week stay advantages, and cancellation checks for peaceful Indian weekend trips.</p>
+              <a href="blog-travel-booking-windows.html" class="blog-read-more">Read Guide &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Quick Answers</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>Everything you need to know about revealing codes, affiliate links, and demo catalog terms.</p>
+          </div>
+          <div class="faq-controls">
+            <button type="button" id="faq-expand-all" class="btn btn-outline btn-sm">Expand All</button>
+            <button type="button" id="faq-collapse-all" class="btn btn-outline btn-sm">Collapse All</button>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How does the Show Code button work on SaveAtlas?</summary>
+            <div class="faq-body">
+              <p>Promo codes remain masked in the card stub until you select <strong>Show Code</strong>. Clicking it reveals the exact code in monospace, attempts to copy it automatically using the Clipboard API (with a fallback copy helper), and updates the button to <strong>Copy Code</strong> so you can copy again anytime.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Why do some deals say "No Code Needed"?</summary>
+            <div class="faq-body">
+              <p>Direct Deals represent seasonal price markdowns, bundle discounts, or free shipping thresholds that are applied automatically at merchant checkout. You do not need to paste a voucher string for those offers.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are the merchants and vouchers on SaveAtlas guaranteed to work?</summary>
+            <div class="faq-body">
+              <p>SaveAtlas presents an original curated demonstration catalog of Indian shopping offers. Even with live merchant promos, terms such as minimum cart thresholds, prepaid eligibility, pincode availability, and expiry dates vary by merchant checkout and should always be verified before payment.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does SaveAtlas earn affiliate commissions?</summary>
+            <div class="faq-body">
+              <p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How can I report an expired code or suggest a new merchant offer?</summary>
+            <div class="faq-body">
+              <p>Visit the <a href="contact.html">Contact page</a> and select either "Report an expired code" or "Submit a deal" from the topic menu, or email <a href="mailto:support@saveatlas.in">support@saveatlas.in</a> directly.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact-band" aria-label="Direct Contact Information">
+    <div class="container contact-band-inner">
+      <div class="contact-band-intro">
+        <span class="eyebrow eyebrow-olive">Direct Contact</span>
+        <h2>Reach Karan Malhotra</h2>
+        <p>Questions about curated listings, merchant partnerships, or policy inquiries? Connect with our New Delhi desk.</p>
+      </div>
+      <div class="contact-band-grid">
+        <div class="contact-chip">
+          <span class="contact-chip-label">Editorial Contact</span>
+          <strong>Karan Malhotra</strong>
+          <small>Editorial &amp; Merchant Partnerships Lead</small>
+        </div>
+        <div class="contact-chip">
+          <span class="contact-chip-label">Phone (India)</span>
+          <a href="tel:+919811254907">+91 98112 54907</a>
+          <small>Monday – Saturday, 10:00 AM – 7:00 PM IST</small>
+        </div>
+        <div class="contact-chip">
+          <span class="contact-chip-label">Email</span>
+          <a href="mailto:support@saveatlas.in">support@saveatlas.in</a>
+          <small>Replies typically within 1–2 business days</small>
+        </div>
+        <div class="contact-chip">
+          <span class="contact-chip-label">Office Address</span>
+          <strong>301, Connaught Arcade, Outer Circle, Connaught Place, New Delhi 110001, India</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">
+            <img src="assets/favicon.svg" alt="" class="brand-mark" width="32" height="32" />
+            <span>Save<em>Atlas</em></span>
+          </a>
+          <p class="footer-about">A calm, independent coupons and shopping-guide catalog built for Indian online shoppers who prefer clarity over clutter.</p>
+          <span class="footer-tagline">Curated Coupons &amp; Verified Codes</span>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="deals.html">All Deals</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="blogs.html">Savings Guides</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Legal Pages</h3>
+          <ul class="footer-links">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="cookies-policy.html">Cookies Policy</a></li>
+            <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Direct Contact</h3>
+          <div class="footer-contact-lines">
+            <span><strong>Karan Malhotra</strong></span>
+            <span>Editorial &amp; Merchant Partnerships Lead</span>
+            <a href="tel:+919811254907">+91 98112 54907</a>
+            <a href="mailto:support@saveatlas.in">support@saveatlas.in</a>
+            <span>301, Connaught Arcade, Outer Circle, Connaught Place, New Delhi 110001, India</span>
+            <span>Monday – Saturday, 10:00 AM – 7:00 PM IST</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span data-year>2026</span> SaveAtlas. All rights reserved. Demo catalog — verify checkout terms before payment.</p>
+        <nav class="legal-pills" aria-label="Legal Policy Links">
+          <a href="privacy-policy.html" class="legal-pill">Privacy Policy</a>
+          <a href="cookies-policy.html" class="legal-pill">Cookies Policy</a>
+          <a href="terms-and-conditions.html" class="legal-pill">Terms &amp; Conditions</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

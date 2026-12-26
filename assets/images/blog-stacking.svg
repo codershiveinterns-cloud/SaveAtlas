@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Illustration of stacking store promo codes, bank offers, and wallet cashback">
+  <rect width="640" height="360" fill="#211913"/>
+  <rect x="18" y="18" width="604" height="324" rx="26" fill="#2B2017" stroke="#473527" stroke-width="1.5"/>
+  <circle cx="560" cy="70" r="95" fill="#C2490A" opacity="0.16"/>
+  <circle cx="70" cy="300" r="88" fill="#3E5C2A" opacity="0.22"/>
+
+  <!-- Title pill -->
+  <rect x="46" y="44" width="166" height="30" rx="15" fill="#FDECE2"/>
+  <text x="129" y="63" text-anchor="middle" fill="#9E3906" font-family="sans-serif" font-size="11.5" font-weight="800" letter-spacing="1">STACKING GUIDE</text>
+
+  <!-- 3 Stacked Layer Cards -->
+  <!-- Layer 3: Wallet Cashback -->
+  <g transform="translate(88 92)">
+    <rect x="0" y="0" width="320" height="72" rx="14" fill="#3E5C2A"/>
+    <circle cx="38" cy="36" r="18" fill="#E8EFE2"/>
+    <text x="38" y="41" text-anchor="middle" fill="#3E5C2A" font-family="sans-serif" font-size="14" font-weight="800">3</text>
+    <text x="72" y="32" fill="#FFFFFF" font-family="sans-serif" font-size="15" font-weight="700">Wallet &amp; UPI Cashback</text>
+    <text x="72" y="52" fill="#E8EFE2" font-family="sans-serif" font-size="12">Flat ₹150 reward after delivery</text>
+  </g>
+
+  <!-- Layer 2: Bank Instant Discount -->
+  <g transform="translate(124 148)">
+    <rect x="0" y="0" width="320" height="72" rx="14" fill="#C98A12"/>
+    <circle cx="38" cy="36" r="18" fill="#211913"/>
+    <text x="38" y="41" text-anchor="middle" fill="#FCF3DF" font-family="sans-serif" font-size="14" font-weight="800">2</text>
+    <text x="72" y="32" fill="#211913" font-family="sans-serif" font-size="15" font-weight="800">Bank Card Instant Discount</text>
+    <text x="72" y="52" fill="#36271C" font-family="sans-serif" font-size="12" font-weight="600">10% off above festive threshold</text>
+  </g>
+
+  <!-- Layer 1: Store Promo Code -->
+  <g transform="translate(160 204)">
+    <rect x="0" y="0" width="320" height="76" rx="14" fill="#FDF9F3"/>
+    <rect x="0" y="0" width="12" height="76" rx="6" fill="#C2490A"/>
+    <circle cx="44" cy="38" r="18" fill="#FDECE2"/>
+    <text x="44" y="43" text-anchor="middle" fill="#C2490A" font-family="sans-serif" font-size="14" font-weight="800">1</text>
+    <text x="78" y="33" fill="#211913" font-family="sans-serif" font-size="15.5" font-weight="800">Merchant Promo Code</text>
+    <text x="78" y="54" fill="#6B5B4E" font-family="monospace" font-size="12.5" font-weight="700">FESTIVE15 &#8226; APPLIED FIRST</text>
+  </g>
+
+  <!-- Right Result Badge -->
+  <g transform="translate(496 130)">
+    <rect x="0" y="0" width="98" height="114" rx="18" fill="#C2490A"/>
+    <text x="49" y="36" text-anchor="middle" fill="#FDECE2" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">NET CART</text>
+    <text x="49" y="70" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="800">Max</text>
+    <text x="49" y="94" text-anchor="middle" fill="#FCF3DF" font-family="sans-serif" font-size="12" font-weight="700">Savings</text>
+  </g>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" width="560" height="440" role="img" aria-label="Layered stack of curated coupon vouchers and promo cards">
+  <defs>
+    <linearGradient id="sa-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B2017"/>
+      <stop offset="100%" stop-color="#1B130E"/>
+    </linearGradient>
+    <linearGradient id="sa-saffron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D65814"/>
+      <stop offset="100%" stop-color="#A83C06"/>
+    </linearGradient>
+    <linearGradient id="sa-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DDA022"/>
+      <stop offset="100%" stop-color="#B97B0C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer soft canvas frame -->
+  <rect x="16" y="16" width="528" height="408" rx="34" fill="url(#sa-bg)"/>
+  <rect x="17" y="17" width="526" height="406" rx="33" fill="none" stroke="#473527" stroke-width="1.5"/>
+
+  <!-- Subtle warm orbital rings (Atlas motif) -->
+  <circle cx="280" cy="220" r="168" fill="none" stroke="#3A2B20" stroke-width="1.2" stroke-dasharray="5 7"/>
+  <circle cx="280" cy="220" r="126" fill="none" stroke="#3A2B20" stroke-width="1"/>
+  <circle cx="96" cy="108" r="32" fill="#3E5C2A" opacity="0.22"/>
+  <circle cx="468" cy="340" r="46" fill="#C2490A" opacity="0.18"/>
+  <circle cx="458" cy="96" r="10" fill="#C98A12" opacity="0.7"/>
+  <circle cx="102" cy="342" r="7" fill="#EFC4A8" opacity="0.5"/>
+
+  <!-- Back Voucher Card (Olive Leaf, tilted right) -->
+  <g transform="translate(110 72) rotate(7 185 88)">
+    <rect x="0" y="0" width="340" height="148" rx="18" fill="#3E5C2A"/>
+    <path d="M98 0 V148" stroke="#E8EFE2" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="5 5"/>
+    <circle cx="98" cy="0" r="10" fill="#211913"/>
+    <circle cx="98" cy="148" r="10" fill="#211913"/>
+    <text x="26" y="64" fill="#FCF3DF" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">PANTRY</text>
+    <text x="26" y="96" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="800">FREE</text>
+    <text x="122" y="54" fill="#E8EFE2" font-family="sans-serif" font-size="14" font-weight="600">Monthly Grocery Basket</text>
+    <rect x="122" y="72" width="168" height="10" rx="5" fill="#E8EFE2" opacity="0.3"/>
+    <rect x="122" y="92" width="124" height="10" rx="5" fill="#E8EFE2" opacity="0.22"/>
+    <rect x="122" y="114" width="96" height="18" rx="9" fill="#E8EFE2" opacity="0.2"/>
+  </g>
+
+  <!-- Middle Voucher Card (Marigold, tilted left) -->
+  <g transform="translate(76 138) rotate(-5 185 86)">
+    <rect x="0" y="0" width="356" height="154" rx="20" fill="url(#sa-gold)"/>
+    <path d="M110 0 V154" stroke="#211913" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="6 5"/>
+    <circle cx="110" cy="0" r="11" fill="#211913"/>
+    <circle cx="110" cy="154" r="11" fill="#211913"/>
+    <text x="24" y="66" fill="#211913" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" opacity="0.75">FESTIVE EDIT</text>
+    <text x="24" y="102" fill="#211913" font-family="sans-serif" font-size="30" font-weight="800">25%</text>
+    <text x="134" y="54" fill="#211913" font-family="sans-serif" font-size="16" font-weight="700">Handloom &amp; Homeware</text>
+    <rect x="134" y="72" width="184" height="10" rx="5" fill="#211913" opacity="0.18"/>
+    <rect x="134" y="94" width="142" height="10" rx="5" fill="#211913" opacity="0.14"/>
+    <rect x="134" y="118" width="110" height="22" rx="11" fill="#211913" opacity="0.14"/>
+  </g>
+
+  <!-- Front Hero Coupon Ticket (Warm Cream with Saffron Stub) -->
+  <g transform="translate(88 216)">
+    <!-- Drop shadow -->
+    <rect x="6" y="12" width="384" height="152" rx="22" fill="#120C08" opacity="0.45"/>
+    <!-- Cream body -->
+    <path d="M22 0 H362 A22 22 0 0 1 384 22 V62 A14 14 0 0 0 384 90 V130 A22 22 0 0 1 362 152 H22 A22 22 0 0 1 0 130 V90 A14 14 0 0 0 0 62 V22 A22 22 0 0 1 22 0 Z" fill="#FDF9F3"/>
+    <!-- Left Saffron Stub -->
+    <path d="M22 0 H126 V152 H22 A22 22 0 0 1 0 130 V90 A14 14 0 0 0 0 62 V22 A22 22 0 0 1 22 0 Z" fill="url(#sa-saffron)"/>
+    <!-- Perforation line -->
+    <line x1="126" y1="12" x2="126" y2="140" stroke="#D8C8B4" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"/>
+
+    <!-- Stub Copy -->
+    <text x="63" y="48" text-anchor="middle" fill="#FDECE2" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">PROMO CODE</text>
+    <text x="63" y="88" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="31" font-weight="800">₹500</text>
+    <text x="63" y="112" text-anchor="middle" fill="#FCF3DF" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">OFF ORDER</text>
+
+    <!-- Main Ticket Copy -->
+    <rect x="148" y="24" width="118" height="22" rx="11" fill="#E8EFE2"/>
+    <circle cx="161" cy="35" r="4" fill="#3E5C2A"/>
+    <text x="172" y="39" fill="#3E5C2A" font-family="sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.4">CHECKED TERMS</text>
+
+    <text x="148" y="70" fill="#211913" font-family="sans-serif" font-size="18" font-weight="800">Curated Audio &amp; Desk</text>
+    <text x="148" y="90" fill="#6B5B4E" font-family="sans-serif" font-size="12" font-weight="500">Min. cart ₹2,999 &#8226; Prepaid &amp; UPI</text>
+
+    <!-- Masked Code Strip + Copy Pill -->
+    <rect x="148" y="106" width="134" height="32" rx="10" fill="#F7EFE4" stroke="#EFC4A8" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="215" y="127" text-anchor="middle" fill="#211913" font-family="monospace" font-size="13" font-weight="700" letter-spacing="2">BANYAN500</text>
+
+    <rect x="290" y="106" width="76" height="32" rx="16" fill="#211913"/>
+    <text x="328" y="126" text-anchor="middle" fill="#FDF9F3" font-family="sans-serif" font-size="11.5" font-weight="700">Copy</text>
+  </g>
+
+  <!-- Floating Verified Atlas Seal -->
+  <g transform="translate(420 132)">
+    <circle cx="38" cy="38" r="36" fill="#3E5C2A"/>
+    <circle cx="38" cy="38" r="29" fill="none" stroke="#E8EFE2" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <path d="M25 38.5 L34 47.5 L51 29.5" fill="none" stroke="#FCF3DF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Top Left Compass Pill -->
+  <g transform="translate(46 46)">
+    <rect x="0" y="0" width="144" height="34" rx="17" fill="#2D221A" stroke="#4D3A2C" stroke-width="1"/>
+    <circle cx="19" cy="17" r="7" fill="#C98A12"/>
+    <circle cx="19" cy="17" r="3" fill="#211913"/>
+    <text x="34" y="21" fill="#F7EFE4" font-family="sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4">18 Active Offers</text>
+  </g>
+
+  <!-- Bottom Decorative Sparkles -->
+  <g fill="#C98A12">
+    <path d="M472 224 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
+    <path d="M58 212 l2.2 6.5 6.5 2.2 -6.5 2.2 -2.2 6.5 -2.2 -6.5 -6.5 -2.2 6.5 -2.2z" fill="#EFC4A8"/>
+  </g>
+</svg>

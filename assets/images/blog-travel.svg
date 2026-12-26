@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Warm Indian hill homestay arch, sun, and domestic flight booking ticket">
+  <rect width="640" height="360" fill="#FCF3DF"/>
+  <rect x="18" y="18" width="604" height="324" rx="26" fill="#FDF9F3" stroke="#EAD194" stroke-width="1.5"/>
+
+  <!-- Warm sunset sky backdrop inside rounded frame -->
+  <clipPath id="sa-travel-clip">
+    <rect x="42" y="42" width="320" height="276" rx="22"/>
+  </clipPath>
+  <g clip-path="url(#sa-travel-clip)">
+    <rect x="42" y="42" width="320" height="276" fill="#FDECE2"/>
+    <circle cx="242" cy="126" r="56" fill="#C98A12" opacity="0.88"/>
+    <path d="M42 232 Q130 166 226 218 T362 198 V318 H42 Z" fill="#C2490A" opacity="0.8"/>
+    <path d="M42 258 Q160 198 270 248 T362 232 V318 H42 Z" fill="#3E5C2A"/>
+    <!-- Stylized Arch Homestay Silhouette -->
+    <path d="M126 318 V246 A42 42 0 0 1 210 246 V318 Z" fill="#211913"/>
+    <path d="M148 318 V256 A20 20 0 0 1 188 256 V318 Z" fill="#FCF3DF"/>
+  </g>
+
+  <!-- Right Boarding Pass / Booking Window Card -->
+  <g transform="translate(388 54)">
+    <rect x="0" y="0" width="212" height="252" rx="22" fill="#211913"/>
+    <rect x="18" y="18" width="114" height="24" rx="12" fill="#FDECE2"/>
+    <text x="75" y="34" text-anchor="middle" fill="#9E3906" font-family="sans-serif" font-size="10" font-weight="800" letter-spacing="0.8">BOOKING WINDOW</text>
+
+    <text x="18" y="76" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="800">DEL &#8594; GOI</text>
+    <text x="18" y="96" fill="#EFC4A8" font-family="sans-serif" font-size="11.5">Ideal lead time: 3–5 weeks</text>
+
+    <line x1="18" y1="118" x2="194" y2="118" stroke="#473527" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+    <!-- Mini Calendar Grid -->
+    <g transform="translate(18 134)">
+      <rect x="0" y="0" width="24" height="20" rx="5" fill="#35281F"/>
+      <rect x="30" y="0" width="24" height="20" rx="5" fill="#35281F"/>
+      <rect x="60" y="0" width="24" height="20" rx="5" fill="#3E5C2A"/>
+      <rect x="90" y="0" width="24" height="20" rx="5" fill="#3E5C2A"/>
+      <rect x="120" y="0" width="24" height="20" rx="5" fill="#C98A12"/>
+      <rect x="150" y="0" width="24" height="20" rx="5" fill="#35281F"/>
+
+      <rect x="0" y="28" width="24" height="20" rx="5" fill="#35281F"/>
+      <rect x="30" y="28" width="24" height="20" rx="5" fill="#3E5C2A"/>
+      <rect x="60" y="28" width="24" height="20" rx="5" fill="#C2490A"/>
+      <rect x="90" y="28" width="24" height="20" rx="5" fill="#C2490A"/>
+      <rect x="120" y="28" width="24" height="20" rx="5" fill="#35281F"/>
+      <rect x="150" y="28" width="24" height="20" rx="5" fill="#35281F"/>
+    </g>
+
+    <rect x="18" y="200" width="176" height="32" rx="16" fill="#C98A12"/>
+    <text x="106" y="220" text-anchor="middle" fill="#211913" font-family="sans-serif" font-size="11.5" font-weight="800">Mid-Week Sweet Spot</text>
+  </g>
+</svg>
